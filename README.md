@@ -63,7 +63,7 @@ IntelligentMaintenanceAgent/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/BALABALAJI-KUKKALA/intelligent-maintenance-agent.git
 ```
 
 ### 2. Navigate to the Project Folder
